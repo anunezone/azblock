@@ -2,7 +2,7 @@
 
 **Menos anúncios no YouTube e menos atraso em lives.** Uma extensão gratuita da [Anunezone](https://anunezone.com).
 
-[**Baixar o AZBlock 3.0.0**](https://azblock.anunezone.com/#instalar) · [Dúvidas](https://azblock.anunezone.com/#duvidas) · [Relatar um problema](https://github.com/anunezone/azblock/issues)
+[**Baixar o AZBlock 3.1.0**](https://azblock.anunezone.com/#instalar) · [Dúvidas](https://azblock.anunezone.com/#duvidas) · [Relatar um problema](https://github.com/anunezone/azblock/issues)
 
 ![Horizonte, ilustração do AZBlock](https://azblock.anunezone.com/horizonte.webp)
 
